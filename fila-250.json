@@ -1,0 +1,2502 @@
+[
+  {
+    "slug": "supino-reto-com-barra",
+    "nome": "Supino reto com barra",
+    "grupo": "peito",
+    "equipamento": "barra e banco",
+    "status": "feito",
+    "gif": "gifs/peito/supino-reto.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 1
+  },
+  {
+    "slug": "supino-inclinado-com-halteres",
+    "nome": "Supino inclinado com halteres",
+    "grupo": "peito",
+    "equipamento": "halteres e banco inclinado",
+    "status": "feito",
+    "gif": "gifs/peito/supino-inclinado-halteres.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 2
+  },
+  {
+    "slug": "crucifixo-com-halteres",
+    "nome": "Crucifixo com halteres",
+    "grupo": "peito",
+    "equipamento": "halteres e banco",
+    "status": "feito",
+    "gif": "gifs/peito/crucifixo-halteres.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 3
+  },
+  {
+    "slug": "flexao-de-braco",
+    "nome": "Flexão de braço",
+    "grupo": "peito",
+    "equipamento": "peso corporal",
+    "status": "feito",
+    "gif": "gifs/peito/flexao-de-braco.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 4
+  },
+  {
+    "slug": "supino-reto-com-halteres",
+    "nome": "Supino reto com halteres",
+    "grupo": "peito",
+    "equipamento": "halteres e banco",
+    "status": "pendente",
+    "gif": "gifs/peito/supino-reto-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 5
+  },
+  {
+    "slug": "supino-inclinado-com-barra",
+    "nome": "Supino inclinado com barra",
+    "grupo": "peito",
+    "equipamento": "barra e banco inclinado",
+    "status": "pendente",
+    "gif": "gifs/peito/supino-inclinado-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 6
+  },
+  {
+    "slug": "supino-declinado-com-barra",
+    "nome": "Supino declinado com barra",
+    "grupo": "peito",
+    "equipamento": "barra e banco declinado",
+    "status": "pendente",
+    "gif": "gifs/peito/supino-declinado-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 7
+  },
+  {
+    "slug": "supino-declinado-com-halteres",
+    "nome": "Supino declinado com halteres",
+    "grupo": "peito",
+    "equipamento": "halteres e banco declinado",
+    "status": "pendente",
+    "gif": "gifs/peito/supino-declinado-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 8
+  },
+  {
+    "slug": "crucifixo-na-maquina-peck-deck",
+    "nome": "Crucifixo na máquina (peck deck)",
+    "grupo": "peito",
+    "equipamento": "máquina peck deck",
+    "status": "pendente",
+    "gif": "gifs/peito/crucifixo-na-maquina-peck-deck.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 9
+  },
+  {
+    "slug": "crossover-na-polia-alta",
+    "nome": "Crossover na polia alta",
+    "grupo": "peito",
+    "equipamento": "polia alta",
+    "status": "pendente",
+    "gif": "gifs/peito/crossover-na-polia-alta.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 10
+  },
+  {
+    "slug": "crossover-na-polia-baixa",
+    "nome": "Crossover na polia baixa",
+    "grupo": "peito",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/peito/crossover-na-polia-baixa.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 11
+  },
+  {
+    "slug": "supino-na-maquina",
+    "nome": "Supino na máquina",
+    "grupo": "peito",
+    "equipamento": "máquina de supino",
+    "status": "pendente",
+    "gif": "gifs/peito/supino-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 12
+  },
+  {
+    "slug": "supino-inclinado-na-maquina",
+    "nome": "Supino inclinado na máquina",
+    "grupo": "peito",
+    "equipamento": "máquina inclinada",
+    "status": "pendente",
+    "gif": "gifs/peito/supino-inclinado-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 13
+  },
+  {
+    "slug": "flexao-inclinada",
+    "nome": "Flexão inclinada",
+    "grupo": "peito",
+    "equipamento": "banco ou suporte",
+    "status": "pendente",
+    "gif": "gifs/peito/flexao-inclinada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 14
+  },
+  {
+    "slug": "flexao-declinada",
+    "nome": "Flexão declinada",
+    "grupo": "peito",
+    "equipamento": "banco",
+    "status": "pendente",
+    "gif": "gifs/peito/flexao-declinada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 15
+  },
+  {
+    "slug": "flexao-diamante",
+    "nome": "Flexão diamante",
+    "grupo": "peito",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/peito/flexao-diamante.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 16
+  },
+  {
+    "slug": "flexao-com-joelhos-apoiados",
+    "nome": "Flexão com joelhos apoiados",
+    "grupo": "peito",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/peito/flexao-com-joelhos-apoiados.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 17
+  },
+  {
+    "slug": "pullover-com-halter",
+    "nome": "Pullover com halter",
+    "grupo": "peito",
+    "equipamento": "halter e banco",
+    "status": "pendente",
+    "gif": "gifs/peito/pullover-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 18
+  },
+  {
+    "slug": "pullover-na-polia",
+    "nome": "Pullover na polia",
+    "grupo": "peito",
+    "equipamento": "polia alta",
+    "status": "pendente",
+    "gif": "gifs/peito/pullover-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 19
+  },
+  {
+    "slug": "supino-no-smith",
+    "nome": "Supino no Smith",
+    "grupo": "peito",
+    "equipamento": "Smith e banco",
+    "status": "pendente",
+    "gif": "gifs/peito/supino-no-smith.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 20
+  },
+  {
+    "slug": "supino-inclinado-no-smith",
+    "nome": "Supino inclinado no Smith",
+    "grupo": "peito",
+    "equipamento": "Smith e banco inclinado",
+    "status": "pendente",
+    "gif": "gifs/peito/supino-inclinado-no-smith.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 21
+  },
+  {
+    "slug": "fly-inclinado-na-polia",
+    "nome": "Fly inclinado na polia",
+    "grupo": "peito",
+    "equipamento": "polia e banco inclinado",
+    "status": "pendente",
+    "gif": "gifs/peito/fly-inclinado-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 22
+  },
+  {
+    "slug": "fly-declinado-na-polia",
+    "nome": "Fly declinado na polia",
+    "grupo": "peito",
+    "equipamento": "polia e banco declinado",
+    "status": "pendente",
+    "gif": "gifs/peito/fly-declinado-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 23
+  },
+  {
+    "slug": "flexao-arqueiro",
+    "nome": "Flexão arqueiro",
+    "grupo": "peito",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/peito/flexao-arqueiro.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 24
+  },
+  {
+    "slug": "flexao-pliometrica",
+    "nome": "Flexão pliométrica",
+    "grupo": "peito",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/peito/flexao-pliometrica.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 25
+  },
+  {
+    "slug": "floor-press-com-halteres",
+    "nome": "Floor press com halteres",
+    "grupo": "peito",
+    "equipamento": "halteres e solo",
+    "status": "pendente",
+    "gif": "gifs/peito/floor-press-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 26
+  },
+  {
+    "slug": "press-landmine-para-peito",
+    "nome": "Press landmine para peito",
+    "grupo": "peito",
+    "equipamento": "barra landmine",
+    "status": "pendente",
+    "gif": "gifs/peito/press-landmine-para-peito.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 27
+  },
+  {
+    "slug": "svend-press",
+    "nome": "Svend press",
+    "grupo": "peito",
+    "equipamento": "anilha",
+    "status": "pendente",
+    "gif": "gifs/peito/svend-press.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 28
+  },
+  {
+    "slug": "mergulho-nas-paralelas-para-peito",
+    "nome": "Mergulho nas paralelas para peito",
+    "grupo": "peito",
+    "equipamento": "paralelas",
+    "status": "pendente",
+    "gif": "gifs/peito/mergulho-nas-paralelas-para-peito.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 29
+  },
+  {
+    "slug": "crossover-unilateral-na-polia",
+    "nome": "Crossover unilateral na polia",
+    "grupo": "peito",
+    "equipamento": "polia",
+    "status": "pendente",
+    "gif": "gifs/peito/crossover-unilateral-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 30
+  },
+  {
+    "slug": "puxada-frontal-na-polia",
+    "nome": "Puxada frontal na polia",
+    "grupo": "costas",
+    "equipamento": "polia alta",
+    "status": "feito",
+    "gif": "gifs/costas/puxada-frontal.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 1
+  },
+  {
+    "slug": "remada-curvada-com-barra",
+    "nome": "Remada curvada com barra",
+    "grupo": "costas",
+    "equipamento": "barra",
+    "status": "feito",
+    "gif": "gifs/costas/remada-curvada.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 2
+  },
+  {
+    "slug": "levantamento-terra",
+    "nome": "Levantamento terra",
+    "grupo": "costas",
+    "equipamento": "barra",
+    "status": "feito",
+    "gif": "gifs/costas/levantamento-terra.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 3
+  },
+  {
+    "slug": "barra-fixa-pronada",
+    "nome": "Barra fixa pronada",
+    "grupo": "costas",
+    "equipamento": "barra fixa",
+    "status": "pendente",
+    "gif": "gifs/costas/barra-fixa-pronada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 4
+  },
+  {
+    "slug": "barra-fixa-supinada",
+    "nome": "Barra fixa supinada",
+    "grupo": "costas",
+    "equipamento": "barra fixa",
+    "status": "pendente",
+    "gif": "gifs/costas/barra-fixa-supinada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 5
+  },
+  {
+    "slug": "barra-fixa-pegada-neutra",
+    "nome": "Barra fixa pegada neutra",
+    "grupo": "costas",
+    "equipamento": "barra fixa",
+    "status": "pendente",
+    "gif": "gifs/costas/barra-fixa-pegada-neutra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 6
+  },
+  {
+    "slug": "puxada-supinada-na-polia",
+    "nome": "Puxada supinada na polia",
+    "grupo": "costas",
+    "equipamento": "polia alta",
+    "status": "pendente",
+    "gif": "gifs/costas/puxada-supinada-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 7
+  },
+  {
+    "slug": "puxada-neutra-com-triangulo",
+    "nome": "Puxada neutra com triângulo",
+    "grupo": "costas",
+    "equipamento": "polia alta e triângulo",
+    "status": "pendente",
+    "gif": "gifs/costas/puxada-neutra-com-triangulo.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 8
+  },
+  {
+    "slug": "remada-baixa-na-polia",
+    "nome": "Remada baixa na polia",
+    "grupo": "costas",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-baixa-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 9
+  },
+  {
+    "slug": "remada-unilateral-com-halter",
+    "nome": "Remada unilateral com halter",
+    "grupo": "costas",
+    "equipamento": "halter e banco",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-unilateral-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 10
+  },
+  {
+    "slug": "remada-cavalinho",
+    "nome": "Remada cavalinho",
+    "grupo": "costas",
+    "equipamento": "barra T ou máquina",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-cavalinho.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 11
+  },
+  {
+    "slug": "remada-na-maquina-articulada",
+    "nome": "Remada na máquina articulada",
+    "grupo": "costas",
+    "equipamento": "máquina articulada",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-na-maquina-articulada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 12
+  },
+  {
+    "slug": "pulldown-com-bracos-estendidos",
+    "nome": "Pulldown com braços estendidos",
+    "grupo": "costas",
+    "equipamento": "polia alta e barra",
+    "status": "pendente",
+    "gif": "gifs/costas/pulldown-com-bracos-estendidos.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 13
+  },
+  {
+    "slug": "remada-invertida",
+    "nome": "Remada invertida",
+    "grupo": "costas",
+    "equipamento": "barra baixa ou TRX",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-invertida.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 14
+  },
+  {
+    "slug": "remada-pendlay",
+    "nome": "Remada Pendlay",
+    "grupo": "costas",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-pendlay.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 15
+  },
+  {
+    "slug": "remada-apoiada-no-banco-inclinado",
+    "nome": "Remada apoiada no banco inclinado",
+    "grupo": "costas",
+    "equipamento": "halteres e banco inclinado",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-apoiada-no-banco-inclinado.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 16
+  },
+  {
+    "slug": "face-pull",
+    "nome": "Face pull",
+    "grupo": "costas",
+    "equipamento": "polia e corda",
+    "status": "pendente",
+    "gif": "gifs/costas/face-pull.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 17
+  },
+  {
+    "slug": "hiperextensao-lombar",
+    "nome": "Hiperextensão lombar",
+    "grupo": "costas",
+    "equipamento": "banco romano",
+    "status": "pendente",
+    "gif": "gifs/costas/hiperextensao-lombar.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 18
+  },
+  {
+    "slug": "levantamento-terra-romeno",
+    "nome": "Levantamento terra romeno",
+    "grupo": "costas",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/costas/levantamento-terra-romeno.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 19
+  },
+  {
+    "slug": "levantamento-terra-sumo",
+    "nome": "Levantamento terra sumô",
+    "grupo": "costas",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/costas/levantamento-terra-sumo.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 20
+  },
+  {
+    "slug": "rack-pull",
+    "nome": "Rack pull",
+    "grupo": "costas",
+    "equipamento": "barra e suporte",
+    "status": "pendente",
+    "gif": "gifs/costas/rack-pull.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 21
+  },
+  {
+    "slug": "remada-no-smith",
+    "nome": "Remada no Smith",
+    "grupo": "costas",
+    "equipamento": "Smith",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-no-smith.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 22
+  },
+  {
+    "slug": "puxada-unilateral-na-polia",
+    "nome": "Puxada unilateral na polia",
+    "grupo": "costas",
+    "equipamento": "polia alta",
+    "status": "pendente",
+    "gif": "gifs/costas/puxada-unilateral-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 23
+  },
+  {
+    "slug": "remada-baixa-unilateral-na-polia",
+    "nome": "Remada baixa unilateral na polia",
+    "grupo": "costas",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-baixa-unilateral-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 24
+  },
+  {
+    "slug": "remada-landmine-unilateral",
+    "nome": "Remada landmine unilateral",
+    "grupo": "costas",
+    "equipamento": "barra landmine",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-landmine-unilateral.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 25
+  },
+  {
+    "slug": "remada-landmine-bilateral",
+    "nome": "Remada landmine bilateral",
+    "grupo": "costas",
+    "equipamento": "barra landmine",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-landmine-bilateral.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 26
+  },
+  {
+    "slug": "seal-row",
+    "nome": "Seal row",
+    "grupo": "costas",
+    "equipamento": "halteres e banco elevado",
+    "status": "pendente",
+    "gif": "gifs/costas/seal-row.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 27
+  },
+  {
+    "slug": "remada-gorila",
+    "nome": "Remada gorila",
+    "grupo": "costas",
+    "equipamento": "halteres ou kettlebells",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-gorila.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 28
+  },
+  {
+    "slug": "encolhimento-com-barra",
+    "nome": "Encolhimento com barra",
+    "grupo": "costas",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/costas/encolhimento-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 29
+  },
+  {
+    "slug": "encolhimento-com-halteres",
+    "nome": "Encolhimento com halteres",
+    "grupo": "costas",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/costas/encolhimento-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 30
+  },
+  {
+    "slug": "good-morning-com-barra",
+    "nome": "Good morning com barra",
+    "grupo": "costas",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/costas/good-morning-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 31
+  },
+  {
+    "slug": "remada-alta-na-polia-para-costas",
+    "nome": "Remada alta na polia para costas",
+    "grupo": "costas",
+    "equipamento": "polia alta",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-alta-na-polia-para-costas.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 32
+  },
+  {
+    "slug": "puxada-com-corda-na-polia",
+    "nome": "Puxada com corda na polia",
+    "grupo": "costas",
+    "equipamento": "polia alta e corda",
+    "status": "pendente",
+    "gif": "gifs/costas/puxada-com-corda-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 33
+  },
+  {
+    "slug": "superman-lombar",
+    "nome": "Superman lombar",
+    "grupo": "costas",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/costas/superman-lombar.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 34
+  },
+  {
+    "slug": "remada-curvada-com-halteres",
+    "nome": "Remada curvada com halteres",
+    "grupo": "costas",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/costas/remada-curvada-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 35
+  },
+  {
+    "slug": "agachamento-livre-com-barra",
+    "nome": "Agachamento livre com barra",
+    "grupo": "perna-gluteo",
+    "equipamento": "barra e suporte",
+    "status": "feito",
+    "gif": "gifs/perna/agachamento-livre.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 1
+  },
+  {
+    "slug": "leg-press-45",
+    "nome": "Leg press 45°",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina leg press",
+    "status": "feito",
+    "gif": "gifs/perna/leg-press.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 2
+  },
+  {
+    "slug": "cadeira-extensora",
+    "nome": "Cadeira extensora",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina extensora",
+    "status": "feito",
+    "gif": "gifs/perna/cadeira-extensora.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 3
+  },
+  {
+    "slug": "mesa-flexora",
+    "nome": "Mesa flexora",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina flexora",
+    "status": "feito",
+    "gif": "gifs/perna/mesa-flexora.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 4
+  },
+  {
+    "slug": "agachamento-no-smith",
+    "nome": "Agachamento no Smith",
+    "grupo": "perna-gluteo",
+    "equipamento": "Smith",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-no-smith.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 5
+  },
+  {
+    "slug": "agachamento-hack",
+    "nome": "Agachamento hack",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina hack",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-hack.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 6
+  },
+  {
+    "slug": "agachamento-goblet",
+    "nome": "Agachamento goblet",
+    "grupo": "perna-gluteo",
+    "equipamento": "halter ou kettlebell",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-goblet.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 7
+  },
+  {
+    "slug": "agachamento-bulgaro-com-halteres",
+    "nome": "Agachamento búlgaro com halteres",
+    "grupo": "perna-gluteo",
+    "equipamento": "halteres e banco",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-bulgaro-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 8
+  },
+  {
+    "slug": "agachamento-frontal-com-barra",
+    "nome": "Agachamento frontal com barra",
+    "grupo": "perna-gluteo",
+    "equipamento": "barra e suporte",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-frontal-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 9
+  },
+  {
+    "slug": "agachamento-sumo-com-halter",
+    "nome": "Agachamento sumô com halter",
+    "grupo": "perna-gluteo",
+    "equipamento": "halter",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-sumo-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 10
+  },
+  {
+    "slug": "afundo-com-halteres",
+    "nome": "Afundo com halteres",
+    "grupo": "perna-gluteo",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/perna/afundo-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 11
+  },
+  {
+    "slug": "afundo-com-barra",
+    "nome": "Afundo com barra",
+    "grupo": "perna-gluteo",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/perna/afundo-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 12
+  },
+  {
+    "slug": "avanco-caminhando-com-halteres",
+    "nome": "Avanço caminhando com halteres",
+    "grupo": "perna-gluteo",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/perna/avanco-caminhando-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 13
+  },
+  {
+    "slug": "afundo-reverso-com-halteres",
+    "nome": "Afundo reverso com halteres",
+    "grupo": "perna-gluteo",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/perna/afundo-reverso-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 14
+  },
+  {
+    "slug": "step-up-no-banco",
+    "nome": "Step up no banco",
+    "grupo": "perna-gluteo",
+    "equipamento": "banco e halteres",
+    "status": "pendente",
+    "gif": "gifs/perna/step-up-no-banco.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 15
+  },
+  {
+    "slug": "cadeira-flexora",
+    "nome": "Cadeira flexora",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina flexora sentada",
+    "status": "pendente",
+    "gif": "gifs/perna/cadeira-flexora.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 16
+  },
+  {
+    "slug": "flexora-em-pe-na-maquina",
+    "nome": "Flexora em pé na máquina",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina flexora em pé",
+    "status": "pendente",
+    "gif": "gifs/perna/flexora-em-pe-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 17
+  },
+  {
+    "slug": "stiff-com-barra",
+    "nome": "Stiff com barra",
+    "grupo": "perna-gluteo",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/perna/stiff-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 18
+  },
+  {
+    "slug": "stiff-com-halteres",
+    "nome": "Stiff com halteres",
+    "grupo": "perna-gluteo",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/perna/stiff-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 19
+  },
+  {
+    "slug": "hip-thrust-com-barra",
+    "nome": "Hip thrust com barra",
+    "grupo": "perna-gluteo",
+    "equipamento": "barra e banco",
+    "status": "pendente",
+    "gif": "gifs/perna/hip-thrust-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 20
+  },
+  {
+    "slug": "elevacao-pelvica-na-maquina",
+    "nome": "Elevação pélvica na máquina",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina de hip thrust",
+    "status": "pendente",
+    "gif": "gifs/perna/elevacao-pelvica-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 21
+  },
+  {
+    "slug": "ponte-de-gluteo",
+    "nome": "Ponte de glúteo",
+    "grupo": "perna-gluteo",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/perna/ponte-de-gluteo.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 22
+  },
+  {
+    "slug": "coice-de-gluteo-na-polia",
+    "nome": "Coice de glúteo na polia",
+    "grupo": "perna-gluteo",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/perna/coice-de-gluteo-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 23
+  },
+  {
+    "slug": "abducao-na-polia",
+    "nome": "Abdução na polia",
+    "grupo": "perna-gluteo",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/perna/abducao-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 24
+  },
+  {
+    "slug": "cadeira-abdutora",
+    "nome": "Cadeira abdutora",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina abdutora",
+    "status": "pendente",
+    "gif": "gifs/perna/cadeira-abdutora.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 25
+  },
+  {
+    "slug": "cadeira-adutora",
+    "nome": "Cadeira adutora",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina adutora",
+    "status": "pendente",
+    "gif": "gifs/perna/cadeira-adutora.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 26
+  },
+  {
+    "slug": "aducao-na-polia",
+    "nome": "Adução na polia",
+    "grupo": "perna-gluteo",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/perna/aducao-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 27
+  },
+  {
+    "slug": "frog-pump",
+    "nome": "Frog pump",
+    "grupo": "perna-gluteo",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/perna/frog-pump.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 28
+  },
+  {
+    "slug": "elevacao-pelvica-unilateral",
+    "nome": "Elevação pélvica unilateral",
+    "grupo": "perna-gluteo",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/perna/elevacao-pelvica-unilateral.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 29
+  },
+  {
+    "slug": "hip-thrust-unilateral",
+    "nome": "Hip thrust unilateral",
+    "grupo": "perna-gluteo",
+    "equipamento": "banco",
+    "status": "pendente",
+    "gif": "gifs/perna/hip-thrust-unilateral.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 30
+  },
+  {
+    "slug": "extensao-de-quadril-na-maquina",
+    "nome": "Extensão de quadril na máquina",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina de glúteo",
+    "status": "pendente",
+    "gif": "gifs/perna/extensao-de-quadril-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 31
+  },
+  {
+    "slug": "sissy-squat",
+    "nome": "Sissy squat",
+    "grupo": "perna-gluteo",
+    "equipamento": "peso corporal e suporte",
+    "status": "pendente",
+    "gif": "gifs/perna/sissy-squat.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 32
+  },
+  {
+    "slug": "agachamento-isometrico-na-parede",
+    "nome": "Agachamento isométrico na parede",
+    "grupo": "perna-gluteo",
+    "equipamento": "parede",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-isometrico-na-parede.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 33
+  },
+  {
+    "slug": "leg-press-horizontal",
+    "nome": "Leg press horizontal",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina leg press horizontal",
+    "status": "pendente",
+    "gif": "gifs/perna/leg-press-horizontal.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 34
+  },
+  {
+    "slug": "leg-press-unilateral",
+    "nome": "Leg press unilateral",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina leg press",
+    "status": "pendente",
+    "gif": "gifs/perna/leg-press-unilateral.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 35
+  },
+  {
+    "slug": "agachamento-caixa",
+    "nome": "Agachamento caixa",
+    "grupo": "perna-gluteo",
+    "equipamento": "barra e caixa",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-caixa.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 36
+  },
+  {
+    "slug": "levantamento-terra-trap-bar",
+    "nome": "Levantamento terra trap bar",
+    "grupo": "perna-gluteo",
+    "equipamento": "barra trap",
+    "status": "pendente",
+    "gif": "gifs/perna/levantamento-terra-trap-bar.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 37
+  },
+  {
+    "slug": "flexao-nordica",
+    "nome": "Flexão nórdica",
+    "grupo": "perna-gluteo",
+    "equipamento": "banco e apoio",
+    "status": "pendente",
+    "gif": "gifs/perna/flexao-nordica.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 38
+  },
+  {
+    "slug": "deslizamento-de-calcanhar",
+    "nome": "Deslizamento de calcanhar",
+    "grupo": "perna-gluteo",
+    "equipamento": "slider ou toalha",
+    "status": "pendente",
+    "gif": "gifs/perna/deslizamento-de-calcanhar.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 39
+  },
+  {
+    "slug": "agachamento-pistol-assistido",
+    "nome": "Agachamento pistol assistido",
+    "grupo": "perna-gluteo",
+    "equipamento": "TRX ou suporte",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-pistol-assistido.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 40
+  },
+  {
+    "slug": "agachamento-cossack",
+    "nome": "Agachamento cossack",
+    "grupo": "perna-gluteo",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-cossack.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 41
+  },
+  {
+    "slug": "fire-hydrant",
+    "nome": "Fire hydrant",
+    "grupo": "perna-gluteo",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/perna/fire-hydrant.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 42
+  },
+  {
+    "slug": "agachamento-zercher",
+    "nome": "Agachamento zercher",
+    "grupo": "perna-gluteo",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/perna/agachamento-zercher.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 43
+  },
+  {
+    "slug": "extensao-de-quadril-no-banco-romano",
+    "nome": "Extensão de quadril no banco romano",
+    "grupo": "perna-gluteo",
+    "equipamento": "banco romano",
+    "status": "pendente",
+    "gif": "gifs/perna/extensao-de-quadril-no-banco-romano.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 44
+  },
+  {
+    "slug": "abducao-em-pe-na-maquina",
+    "nome": "Abdução em pé na máquina",
+    "grupo": "perna-gluteo",
+    "equipamento": "máquina abdutora em pé",
+    "status": "pendente",
+    "gif": "gifs/perna/abducao-em-pe-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 45
+  },
+  {
+    "slug": "desenvolvimento-sentado-com-halteres",
+    "nome": "Desenvolvimento sentado com halteres",
+    "grupo": "ombro",
+    "equipamento": "halteres e banco",
+    "status": "feito",
+    "gif": "gifs/ombro/desenvolvimento-sentado-halteres.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 1
+  },
+  {
+    "slug": "elevacao-lateral-com-halteres",
+    "nome": "Elevação lateral com halteres",
+    "grupo": "ombro",
+    "equipamento": "halteres",
+    "status": "feito",
+    "gif": "gifs/ombro/elevacao-lateral.gif",
+    "instrucoes": "preenchida no catalogo.json publicado",
+    "ordem_no_grupo": 2
+  },
+  {
+    "slug": "desenvolvimento-militar-com-barra",
+    "nome": "Desenvolvimento militar com barra",
+    "grupo": "ombro",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/ombro/desenvolvimento-militar-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 3
+  },
+  {
+    "slug": "desenvolvimento-no-smith",
+    "nome": "Desenvolvimento no Smith",
+    "grupo": "ombro",
+    "equipamento": "Smith e banco",
+    "status": "pendente",
+    "gif": "gifs/ombro/desenvolvimento-no-smith.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 4
+  },
+  {
+    "slug": "desenvolvimento-na-maquina",
+    "nome": "Desenvolvimento na máquina",
+    "grupo": "ombro",
+    "equipamento": "máquina de ombro",
+    "status": "pendente",
+    "gif": "gifs/ombro/desenvolvimento-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 5
+  },
+  {
+    "slug": "desenvolvimento-arnold",
+    "nome": "Desenvolvimento Arnold",
+    "grupo": "ombro",
+    "equipamento": "halteres e banco",
+    "status": "pendente",
+    "gif": "gifs/ombro/desenvolvimento-arnold.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 6
+  },
+  {
+    "slug": "desenvolvimento-unilateral-com-halter",
+    "nome": "Desenvolvimento unilateral com halter",
+    "grupo": "ombro",
+    "equipamento": "halter",
+    "status": "pendente",
+    "gif": "gifs/ombro/desenvolvimento-unilateral-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 7
+  },
+  {
+    "slug": "push-press-com-barra",
+    "nome": "Push press com barra",
+    "grupo": "ombro",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/ombro/push-press-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 8
+  },
+  {
+    "slug": "elevacao-frontal-com-halteres",
+    "nome": "Elevação frontal com halteres",
+    "grupo": "ombro",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/ombro/elevacao-frontal-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 9
+  },
+  {
+    "slug": "elevacao-frontal-com-barra",
+    "nome": "Elevação frontal com barra",
+    "grupo": "ombro",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/ombro/elevacao-frontal-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 10
+  },
+  {
+    "slug": "elevacao-frontal-na-polia",
+    "nome": "Elevação frontal na polia",
+    "grupo": "ombro",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/ombro/elevacao-frontal-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 11
+  },
+  {
+    "slug": "elevacao-lateral-na-polia",
+    "nome": "Elevação lateral na polia",
+    "grupo": "ombro",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/ombro/elevacao-lateral-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 12
+  },
+  {
+    "slug": "elevacao-lateral-na-maquina",
+    "nome": "Elevação lateral na máquina",
+    "grupo": "ombro",
+    "equipamento": "máquina lateral",
+    "status": "pendente",
+    "gif": "gifs/ombro/elevacao-lateral-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 13
+  },
+  {
+    "slug": "crucifixo-inverso-na-maquina",
+    "nome": "Crucifixo inverso na máquina",
+    "grupo": "ombro",
+    "equipamento": "máquina peck deck inverso",
+    "status": "pendente",
+    "gif": "gifs/ombro/crucifixo-inverso-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 14
+  },
+  {
+    "slug": "crucifixo-inverso-inclinado-com-halteres",
+    "nome": "Crucifixo inverso inclinado com halteres",
+    "grupo": "ombro",
+    "equipamento": "halteres e banco inclinado",
+    "status": "pendente",
+    "gif": "gifs/ombro/crucifixo-inverso-inclinado-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 15
+  },
+  {
+    "slug": "remada-alta-com-barra",
+    "nome": "Remada alta com barra",
+    "grupo": "ombro",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/ombro/remada-alta-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 16
+  },
+  {
+    "slug": "remada-alta-na-polia",
+    "nome": "Remada alta na polia",
+    "grupo": "ombro",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/ombro/remada-alta-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 17
+  },
+  {
+    "slug": "elevacao-y-inclinada",
+    "nome": "Elevação Y inclinada",
+    "grupo": "ombro",
+    "equipamento": "halteres e banco inclinado",
+    "status": "pendente",
+    "gif": "gifs/ombro/elevacao-y-inclinada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 18
+  },
+  {
+    "slug": "elevacao-t-inclinada",
+    "nome": "Elevação T inclinada",
+    "grupo": "ombro",
+    "equipamento": "halteres e banco inclinado",
+    "status": "pendente",
+    "gif": "gifs/ombro/elevacao-t-inclinada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 19
+  },
+  {
+    "slug": "rotacao-externa-na-polia",
+    "nome": "Rotação externa na polia",
+    "grupo": "ombro",
+    "equipamento": "polia",
+    "status": "pendente",
+    "gif": "gifs/ombro/rotacao-externa-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 20
+  },
+  {
+    "slug": "rotacao-interna-na-polia",
+    "nome": "Rotação interna na polia",
+    "grupo": "ombro",
+    "equipamento": "polia",
+    "status": "pendente",
+    "gif": "gifs/ombro/rotacao-interna-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 21
+  },
+  {
+    "slug": "press-landmine-unilateral",
+    "nome": "Press landmine unilateral",
+    "grupo": "ombro",
+    "equipamento": "barra landmine",
+    "status": "pendente",
+    "gif": "gifs/ombro/press-landmine-unilateral.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 22
+  },
+  {
+    "slug": "press-cubano-com-halteres",
+    "nome": "Press cubano com halteres",
+    "grupo": "ombro",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/ombro/press-cubano-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 23
+  },
+  {
+    "slug": "elevacao-lateral-sentado",
+    "nome": "Elevação lateral sentado",
+    "grupo": "ombro",
+    "equipamento": "halteres e banco",
+    "status": "pendente",
+    "gif": "gifs/ombro/elevacao-lateral-sentado.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 24
+  },
+  {
+    "slug": "desenvolvimento-viking",
+    "nome": "Desenvolvimento viking",
+    "grupo": "ombro",
+    "equipamento": "máquina viking press",
+    "status": "pendente",
+    "gif": "gifs/ombro/desenvolvimento-viking.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 25
+  },
+  {
+    "slug": "rosca-direta-com-barra",
+    "nome": "Rosca direta com barra",
+    "grupo": "biceps",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-direta-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 1
+  },
+  {
+    "slug": "rosca-alternada-com-halteres",
+    "nome": "Rosca alternada com halteres",
+    "grupo": "biceps",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-alternada-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 2
+  },
+  {
+    "slug": "rosca-martelo-com-halteres",
+    "nome": "Rosca martelo com halteres",
+    "grupo": "biceps",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-martelo-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 3
+  },
+  {
+    "slug": "rosca-inclinada-com-halteres",
+    "nome": "Rosca inclinada com halteres",
+    "grupo": "biceps",
+    "equipamento": "halteres e banco inclinado",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-inclinada-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 4
+  },
+  {
+    "slug": "rosca-concentrada",
+    "nome": "Rosca concentrada",
+    "grupo": "biceps",
+    "equipamento": "halter",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-concentrada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 5
+  },
+  {
+    "slug": "rosca-scott-com-barra-w",
+    "nome": "Rosca Scott com barra W",
+    "grupo": "biceps",
+    "equipamento": "barra W e banco Scott",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-scott-com-barra-w.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 6
+  },
+  {
+    "slug": "rosca-scott-na-maquina",
+    "nome": "Rosca Scott na máquina",
+    "grupo": "biceps",
+    "equipamento": "máquina Scott",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-scott-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 7
+  },
+  {
+    "slug": "rosca-na-polia-baixa",
+    "nome": "Rosca na polia baixa",
+    "grupo": "biceps",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-na-polia-baixa.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 8
+  },
+  {
+    "slug": "rosca-martelo-com-corda",
+    "nome": "Rosca martelo com corda",
+    "grupo": "biceps",
+    "equipamento": "polia e corda",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-martelo-com-corda.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 9
+  },
+  {
+    "slug": "rosca-inversa-com-barra",
+    "nome": "Rosca inversa com barra",
+    "grupo": "biceps",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-inversa-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 10
+  },
+  {
+    "slug": "rosca-spider",
+    "nome": "Rosca spider",
+    "grupo": "biceps",
+    "equipamento": "halteres e banco inclinado",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-spider.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 11
+  },
+  {
+    "slug": "rosca-arrastada",
+    "nome": "Rosca arrastada",
+    "grupo": "biceps",
+    "equipamento": "barra",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-arrastada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 12
+  },
+  {
+    "slug": "rosca-zottman",
+    "nome": "Rosca Zottman",
+    "grupo": "biceps",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-zottman.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 13
+  },
+  {
+    "slug": "rosca-unilateral-na-polia",
+    "nome": "Rosca unilateral na polia",
+    "grupo": "biceps",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-unilateral-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 14
+  },
+  {
+    "slug": "rosca-bayesian-na-polia",
+    "nome": "Rosca bayesian na polia",
+    "grupo": "biceps",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-bayesian-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 15
+  },
+  {
+    "slug": "rosca-crucifixo-na-polia-alta",
+    "nome": "Rosca crucifixo na polia alta",
+    "grupo": "biceps",
+    "equipamento": "polia alta",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-crucifixo-na-polia-alta.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 16
+  },
+  {
+    "slug": "rosca-com-barra-w",
+    "nome": "Rosca com barra W",
+    "grupo": "biceps",
+    "equipamento": "barra W",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-com-barra-w.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 17
+  },
+  {
+    "slug": "rosca-com-kettlebell",
+    "nome": "Rosca com kettlebell",
+    "grupo": "biceps",
+    "equipamento": "kettlebell",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-com-kettlebell.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 18
+  },
+  {
+    "slug": "rosca-martelo-cruzada",
+    "nome": "Rosca martelo cruzada",
+    "grupo": "biceps",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-martelo-cruzada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 19
+  },
+  {
+    "slug": "rosca-simultanea-com-halteres",
+    "nome": "Rosca simultânea com halteres",
+    "grupo": "biceps",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/biceps/rosca-simultanea-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 20
+  },
+  {
+    "slug": "triceps-na-polia-com-barra",
+    "nome": "Tríceps na polia com barra",
+    "grupo": "triceps",
+    "equipamento": "polia alta e barra",
+    "status": "pendente",
+    "gif": "gifs/triceps/triceps-na-polia-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 1
+  },
+  {
+    "slug": "triceps-na-polia-com-corda",
+    "nome": "Tríceps na polia com corda",
+    "grupo": "triceps",
+    "equipamento": "polia alta e corda",
+    "status": "pendente",
+    "gif": "gifs/triceps/triceps-na-polia-com-corda.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 2
+  },
+  {
+    "slug": "triceps-unilateral-na-polia",
+    "nome": "Tríceps unilateral na polia",
+    "grupo": "triceps",
+    "equipamento": "polia alta",
+    "status": "pendente",
+    "gif": "gifs/triceps/triceps-unilateral-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 3
+  },
+  {
+    "slug": "triceps-testa-com-barra-w",
+    "nome": "Tríceps testa com barra W",
+    "grupo": "triceps",
+    "equipamento": "barra W e banco",
+    "status": "pendente",
+    "gif": "gifs/triceps/triceps-testa-com-barra-w.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 4
+  },
+  {
+    "slug": "triceps-testa-com-halteres",
+    "nome": "Tríceps testa com halteres",
+    "grupo": "triceps",
+    "equipamento": "halteres e banco",
+    "status": "pendente",
+    "gif": "gifs/triceps/triceps-testa-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 5
+  },
+  {
+    "slug": "triceps-frances-com-halter",
+    "nome": "Tríceps francês com halter",
+    "grupo": "triceps",
+    "equipamento": "halter",
+    "status": "pendente",
+    "gif": "gifs/triceps/triceps-frances-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 6
+  },
+  {
+    "slug": "triceps-frances-na-polia-com-corda",
+    "nome": "Tríceps francês na polia com corda",
+    "grupo": "triceps",
+    "equipamento": "polia e corda",
+    "status": "pendente",
+    "gif": "gifs/triceps/triceps-frances-na-polia-com-corda.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 7
+  },
+  {
+    "slug": "coice-com-halter",
+    "nome": "Coice com halter",
+    "grupo": "triceps",
+    "equipamento": "halter e banco",
+    "status": "pendente",
+    "gif": "gifs/triceps/coice-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 8
+  },
+  {
+    "slug": "coice-de-triceps-na-polia",
+    "nome": "Coice de tríceps na polia",
+    "grupo": "triceps",
+    "equipamento": "polia baixa",
+    "status": "pendente",
+    "gif": "gifs/triceps/coice-de-triceps-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 9
+  },
+  {
+    "slug": "mergulho-no-banco",
+    "nome": "Mergulho no banco",
+    "grupo": "triceps",
+    "equipamento": "banco",
+    "status": "pendente",
+    "gif": "gifs/triceps/mergulho-no-banco.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 10
+  },
+  {
+    "slug": "mergulho-nas-paralelas-para-triceps",
+    "nome": "Mergulho nas paralelas para tríceps",
+    "grupo": "triceps",
+    "equipamento": "paralelas",
+    "status": "pendente",
+    "gif": "gifs/triceps/mergulho-nas-paralelas-para-triceps.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 11
+  },
+  {
+    "slug": "supino-pegada-fechada",
+    "nome": "Supino pegada fechada",
+    "grupo": "triceps",
+    "equipamento": "barra e banco",
+    "status": "pendente",
+    "gif": "gifs/triceps/supino-pegada-fechada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 12
+  },
+  {
+    "slug": "extensao-de-triceps-na-maquina",
+    "nome": "Extensão de tríceps na máquina",
+    "grupo": "triceps",
+    "equipamento": "máquina de tríceps",
+    "status": "pendente",
+    "gif": "gifs/triceps/extensao-de-triceps-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 13
+  },
+  {
+    "slug": "triceps-acima-da-cabeca-unilateral",
+    "nome": "Tríceps acima da cabeça unilateral",
+    "grupo": "triceps",
+    "equipamento": "halter",
+    "status": "pendente",
+    "gif": "gifs/triceps/triceps-acima-da-cabeca-unilateral.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 14
+  },
+  {
+    "slug": "triceps-na-polia-pegada-supinada",
+    "nome": "Tríceps na polia pegada supinada",
+    "grupo": "triceps",
+    "equipamento": "polia alta",
+    "status": "pendente",
+    "gif": "gifs/triceps/triceps-na-polia-pegada-supinada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 15
+  },
+  {
+    "slug": "flexao-fechada-com-joelhos-apoiados",
+    "nome": "Flexão fechada com joelhos apoiados",
+    "grupo": "triceps",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/triceps/flexao-fechada-com-joelhos-apoiados.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 16
+  },
+  {
+    "slug": "jm-press",
+    "nome": "JM press",
+    "grupo": "triceps",
+    "equipamento": "barra e banco",
+    "status": "pendente",
+    "gif": "gifs/triceps/jm-press.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 17
+  },
+  {
+    "slug": "extensao-inclinada-na-polia",
+    "nome": "Extensão inclinada na polia",
+    "grupo": "triceps",
+    "equipamento": "polia alta",
+    "status": "pendente",
+    "gif": "gifs/triceps/extensao-inclinada-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 18
+  },
+  {
+    "slug": "triceps-testa-na-polia",
+    "nome": "Tríceps testa na polia",
+    "grupo": "triceps",
+    "equipamento": "polia baixa e banco",
+    "status": "pendente",
+    "gif": "gifs/triceps/triceps-testa-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 19
+  },
+  {
+    "slug": "press-fechado-na-maquina",
+    "nome": "Press fechado na máquina",
+    "grupo": "triceps",
+    "equipamento": "máquina de supino",
+    "status": "pendente",
+    "gif": "gifs/triceps/press-fechado-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 20
+  },
+  {
+    "slug": "prancha-abdominal",
+    "nome": "Prancha abdominal",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/prancha-abdominal.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 1
+  },
+  {
+    "slug": "prancha-lateral",
+    "nome": "Prancha lateral",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/prancha-lateral.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 2
+  },
+  {
+    "slug": "crunch-no-solo",
+    "nome": "Crunch no solo",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/crunch-no-solo.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 3
+  },
+  {
+    "slug": "crunch-na-maquina",
+    "nome": "Crunch na máquina",
+    "grupo": "abdomen-core",
+    "equipamento": "máquina abdominal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/crunch-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 4
+  },
+  {
+    "slug": "crunch-na-polia",
+    "nome": "Crunch na polia",
+    "grupo": "abdomen-core",
+    "equipamento": "polia alta e corda",
+    "status": "pendente",
+    "gif": "gifs/abdomen/crunch-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 5
+  },
+  {
+    "slug": "elevacao-de-pernas-suspenso",
+    "nome": "Elevação de pernas suspenso",
+    "grupo": "abdomen-core",
+    "equipamento": "barra fixa",
+    "status": "pendente",
+    "gif": "gifs/abdomen/elevacao-de-pernas-suspenso.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 6
+  },
+  {
+    "slug": "elevacao-de-joelhos-suspenso",
+    "nome": "Elevação de joelhos suspenso",
+    "grupo": "abdomen-core",
+    "equipamento": "barra fixa",
+    "status": "pendente",
+    "gif": "gifs/abdomen/elevacao-de-joelhos-suspenso.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 7
+  },
+  {
+    "slug": "elevacao-de-pernas-no-banco",
+    "nome": "Elevação de pernas no banco",
+    "grupo": "abdomen-core",
+    "equipamento": "banco",
+    "status": "pendente",
+    "gif": "gifs/abdomen/elevacao-de-pernas-no-banco.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 8
+  },
+  {
+    "slug": "abdominal-infra-no-solo",
+    "nome": "Abdominal infra no solo",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/abdominal-infra-no-solo.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 9
+  },
+  {
+    "slug": "abdominal-bicicleta",
+    "nome": "Abdominal bicicleta",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/abdominal-bicicleta.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 10
+  },
+  {
+    "slug": "russian-twist",
+    "nome": "Russian twist",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal ou anilha",
+    "status": "pendente",
+    "gif": "gifs/abdomen/russian-twist.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 11
+  },
+  {
+    "slug": "dead-bug",
+    "nome": "Dead bug",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/dead-bug.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 12
+  },
+  {
+    "slug": "hollow-hold",
+    "nome": "Hollow hold",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/hollow-hold.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 13
+  },
+  {
+    "slug": "abdominal-remador",
+    "nome": "Abdominal remador",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/abdominal-remador.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 14
+  },
+  {
+    "slug": "toque-nos-calcanhares",
+    "nome": "Toque nos calcanhares",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/toque-nos-calcanhares.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 15
+  },
+  {
+    "slug": "prancha-com-toque-no-ombro",
+    "nome": "Prancha com toque no ombro",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/prancha-com-toque-no-ombro.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 16
+  },
+  {
+    "slug": "rollout-com-roda-abdominal",
+    "nome": "Rollout com roda abdominal",
+    "grupo": "abdomen-core",
+    "equipamento": "roda abdominal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/rollout-com-roda-abdominal.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 17
+  },
+  {
+    "slug": "crunch-inverso",
+    "nome": "Crunch inverso",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/crunch-inverso.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 18
+  },
+  {
+    "slug": "elevacao-alternada-de-pernas",
+    "nome": "Elevação alternada de pernas",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/elevacao-alternada-de-pernas.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 19
+  },
+  {
+    "slug": "woodchopper-na-polia",
+    "nome": "Woodchopper na polia",
+    "grupo": "abdomen-core",
+    "equipamento": "polia",
+    "status": "pendente",
+    "gif": "gifs/abdomen/woodchopper-na-polia.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 20
+  },
+  {
+    "slug": "pallof-press",
+    "nome": "Pallof press",
+    "grupo": "abdomen-core",
+    "equipamento": "polia",
+    "status": "pendente",
+    "gif": "gifs/abdomen/pallof-press.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 21
+  },
+  {
+    "slug": "prancha-com-elevacao-de-perna",
+    "nome": "Prancha com elevação de perna",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/prancha-com-elevacao-de-perna.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 22
+  },
+  {
+    "slug": "sit-up",
+    "nome": "Sit up",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/sit-up.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 23
+  },
+  {
+    "slug": "v-up",
+    "nome": "V up",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/v-up.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 24
+  },
+  {
+    "slug": "abdominal-tesoura",
+    "nome": "Abdominal tesoura",
+    "grupo": "abdomen-core",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/abdomen/abdominal-tesoura.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 25
+  },
+  {
+    "slug": "panturrilha-em-pe-na-maquina",
+    "nome": "Panturrilha em pé na máquina",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "máquina de panturrilha",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/panturrilha-em-pe-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 1
+  },
+  {
+    "slug": "panturrilha-sentado-na-maquina",
+    "nome": "Panturrilha sentado na máquina",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "máquina sentado",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/panturrilha-sentado-na-maquina.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 2
+  },
+  {
+    "slug": "panturrilha-no-leg-press",
+    "nome": "Panturrilha no leg press",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "leg press",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/panturrilha-no-leg-press.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 3
+  },
+  {
+    "slug": "panturrilha-unilateral-com-halter",
+    "nome": "Panturrilha unilateral com halter",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "halter e degrau",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/panturrilha-unilateral-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 4
+  },
+  {
+    "slug": "panturrilha-no-smith",
+    "nome": "Panturrilha no Smith",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "Smith e degrau",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/panturrilha-no-smith.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 5
+  },
+  {
+    "slug": "panturrilha-burro",
+    "nome": "Panturrilha burro",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "máquina donkey",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/panturrilha-burro.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 6
+  },
+  {
+    "slug": "rosca-de-punho-com-barra",
+    "nome": "Rosca de punho com barra",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "barra e banco",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/rosca-de-punho-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 7
+  },
+  {
+    "slug": "rosca-de-punho-invertida-com-barra",
+    "nome": "Rosca de punho invertida com barra",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "barra e banco",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/rosca-de-punho-invertida-com-barra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 8
+  },
+  {
+    "slug": "rosca-de-punho-com-halter",
+    "nome": "Rosca de punho com halter",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "halter",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/rosca-de-punho-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 9
+  },
+  {
+    "slug": "extensao-de-punho-com-halter",
+    "nome": "Extensão de punho com halter",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "halter",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/extensao-de-punho-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 10
+  },
+  {
+    "slug": "pronacao-e-supinacao-com-halter",
+    "nome": "Pronação e supinação com halter",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "halter",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/pronacao-e-supinacao-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 11
+  },
+  {
+    "slug": "aperto-com-gripper",
+    "nome": "Aperto com gripper",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "gripper",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/aperto-com-gripper.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 12
+  },
+  {
+    "slug": "dead-hang",
+    "nome": "Dead hang",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "barra fixa",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/dead-hang.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 13
+  },
+  {
+    "slug": "enrolamento-de-corda-para-punho",
+    "nome": "Enrolamento de corda para punho",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "wrist roller",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/enrolamento-de-corda-para-punho.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 14
+  },
+  {
+    "slug": "panturrilha-em-pe-com-halteres",
+    "nome": "Panturrilha em pé com halteres",
+    "grupo": "panturrilha-antebraco",
+    "equipamento": "halteres e degrau",
+    "status": "pendente",
+    "gif": "gifs/panturrilha-antebraco/panturrilha-em-pe-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 15
+  },
+  {
+    "slug": "corrida-na-esteira",
+    "nome": "Corrida na esteira",
+    "grupo": "cardio-funcional",
+    "equipamento": "esteira",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/corrida-na-esteira.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 1
+  },
+  {
+    "slug": "bike-ergometrica",
+    "nome": "Bike ergométrica",
+    "grupo": "cardio-funcional",
+    "equipamento": "bike",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/bike-ergometrica.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 2
+  },
+  {
+    "slug": "eliptico",
+    "nome": "Elíptico",
+    "grupo": "cardio-funcional",
+    "equipamento": "elíptico",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/eliptico.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 3
+  },
+  {
+    "slug": "remo-ergometro",
+    "nome": "Remo ergômetro",
+    "grupo": "cardio-funcional",
+    "equipamento": "remo ergômetro",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/remo-ergometro.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 4
+  },
+  {
+    "slug": "simulador-de-escada",
+    "nome": "Simulador de escada",
+    "grupo": "cardio-funcional",
+    "equipamento": "escada ergométrica",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/simulador-de-escada.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 5
+  },
+  {
+    "slug": "burpee",
+    "nome": "Burpee",
+    "grupo": "cardio-funcional",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/burpee.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 6
+  },
+  {
+    "slug": "polichinelo",
+    "nome": "Polichinelo",
+    "grupo": "cardio-funcional",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/polichinelo.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 7
+  },
+  {
+    "slug": "corda-naval",
+    "nome": "Corda naval",
+    "grupo": "cardio-funcional",
+    "equipamento": "corda naval",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/corda-naval.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 8
+  },
+  {
+    "slug": "swing-com-kettlebell",
+    "nome": "Swing com kettlebell",
+    "grupo": "cardio-funcional",
+    "equipamento": "kettlebell",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/swing-com-kettlebell.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 9
+  },
+  {
+    "slug": "salto-na-caixa",
+    "nome": "Salto na caixa",
+    "grupo": "cardio-funcional",
+    "equipamento": "caixa",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/salto-na-caixa.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 10
+  },
+  {
+    "slug": "corrida-estacionaria-com-joelho-alto",
+    "nome": "Corrida estacionária com joelho alto",
+    "grupo": "cardio-funcional",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/corrida-estacionaria-com-joelho-alto.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 11
+  },
+  {
+    "slug": "mountain-climber",
+    "nome": "Mountain climber",
+    "grupo": "cardio-funcional",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/mountain-climber.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 12
+  },
+  {
+    "slug": "thruster-com-halteres",
+    "nome": "Thruster com halteres",
+    "grupo": "cardio-funcional",
+    "equipamento": "halteres",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/thruster-com-halteres.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 13
+  },
+  {
+    "slug": "clean-com-kettlebell",
+    "nome": "Clean com kettlebell",
+    "grupo": "cardio-funcional",
+    "equipamento": "kettlebell",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/clean-com-kettlebell.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 14
+  },
+  {
+    "slug": "snatch-com-halter",
+    "nome": "Snatch com halter",
+    "grupo": "cardio-funcional",
+    "equipamento": "halter",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/snatch-com-halter.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 15
+  },
+  {
+    "slug": "wall-ball",
+    "nome": "Wall ball",
+    "grupo": "cardio-funcional",
+    "equipamento": "bola medicinal e parede",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/wall-ball.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 16
+  },
+  {
+    "slug": "empurrar-treno",
+    "nome": "Empurrar trenó",
+    "grupo": "cardio-funcional",
+    "equipamento": "trenó",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/empurrar-treno.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 17
+  },
+  {
+    "slug": "farmer-walk",
+    "nome": "Farmer walk",
+    "grupo": "cardio-funcional",
+    "equipamento": "halteres ou kettlebells",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/farmer-walk.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 18
+  },
+  {
+    "slug": "bear-crawl",
+    "nome": "Bear crawl",
+    "grupo": "cardio-funcional",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/bear-crawl.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 19
+  },
+  {
+    "slug": "salto-de-corda",
+    "nome": "Salto de corda",
+    "grupo": "cardio-funcional",
+    "equipamento": "corda de pular",
+    "status": "pendente",
+    "gif": "gifs/cardio-funcional/salto-de-corda.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 20
+  },
+  {
+    "slug": "gato-vaca",
+    "nome": "Gato-vaca",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/gato-vaca.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 1
+  },
+  {
+    "slug": "postura-da-crianca",
+    "nome": "Postura da criança",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/postura-da-crianca.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 2
+  },
+  {
+    "slug": "alongamento-cobra",
+    "nome": "Alongamento cobra",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/alongamento-cobra.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 3
+  },
+  {
+    "slug": "alongamento-pombo-para-gluteo",
+    "nome": "Alongamento pombo para glúteo",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/alongamento-pombo-para-gluteo.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 4
+  },
+  {
+    "slug": "alongamento-posterior-de-coxa",
+    "nome": "Alongamento posterior de coxa",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/alongamento-posterior-de-coxa.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 5
+  },
+  {
+    "slug": "alongamento-de-quadriceps-em-pe",
+    "nome": "Alongamento de quadríceps em pé",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/alongamento-de-quadriceps-em-pe.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 6
+  },
+  {
+    "slug": "alongamento-de-panturrilha-na-parede",
+    "nome": "Alongamento de panturrilha na parede",
+    "grupo": "mobilidade",
+    "equipamento": "parede",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/alongamento-de-panturrilha-na-parede.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 7
+  },
+  {
+    "slug": "mobilidade-de-quadril-90-90",
+    "nome": "Mobilidade de quadril 90/90",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/mobilidade-de-quadril-90-90.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 8
+  },
+  {
+    "slug": "rotacao-toracica-no-solo",
+    "nome": "Rotação torácica no solo",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/rotacao-toracica-no-solo.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 9
+  },
+  {
+    "slug": "alongamento-de-peitoral-na-porta",
+    "nome": "Alongamento de peitoral na porta",
+    "grupo": "mobilidade",
+    "equipamento": "batente de porta",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/alongamento-de-peitoral-na-porta.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 10
+  },
+  {
+    "slug": "alongamento-lateral-de-dorsal",
+    "nome": "Alongamento lateral de dorsal",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/alongamento-lateral-de-dorsal.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 11
+  },
+  {
+    "slug": "alongamento-lateral-de-pescoco",
+    "nome": "Alongamento lateral de pescoço",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/alongamento-lateral-de-pescoco.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 12
+  },
+  {
+    "slug": "mobilidade-de-punho",
+    "nome": "Mobilidade de punho",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/mobilidade-de-punho.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 13
+  },
+  {
+    "slug": "mobilidade-de-tornozelo-na-parede",
+    "nome": "Mobilidade de tornozelo na parede",
+    "grupo": "mobilidade",
+    "equipamento": "parede",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/mobilidade-de-tornozelo-na-parede.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 14
+  },
+  {
+    "slug": "respiracao-diafragmatica",
+    "nome": "Respiração diafragmática",
+    "grupo": "mobilidade",
+    "equipamento": "peso corporal",
+    "status": "pendente",
+    "gif": "gifs/mobilidade/respiracao-diafragmatica.gif",
+    "instrucoes": "",
+    "ordem_no_grupo": 15
+  }
+]
