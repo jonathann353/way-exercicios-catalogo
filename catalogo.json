@@ -1,9 +1,119 @@
 [
-  {"slug":"supino-reto","nome":"Supino reto com barra","grupo":"peito","equipamento":"barra e banco","nivel":"intermediario","gif":"gifs/peito/supino-reto.gif","instrucoes":"Desça a barra até o peito com controle e empurre até estender os cotovelos."},
-  {"slug":"supino-inclinado-halteres","nome":"Supino inclinado com halteres","grupo":"peito","equipamento":"halteres e banco inclinado","nivel":"intermediario","gif":"gifs/peito/supino-inclinado-halteres.gif","instrucoes":"Empurre os halteres para cima e para dentro, descendo até a linha do peito."},
-  {"slug":"crucifixo-halteres","nome":"Crucifixo com halteres","grupo":"peito","equipamento":"halteres e banco","nivel":"intermediario","gif":"gifs/peito/crucifixo-halteres.gif","instrucoes":"Abra os braços com leve flexão dos cotovelos e feche abraçando o movimento."},
-  {"slug":"flexao-de-braco","nome":"Flexão de braço","grupo":"peito","equipamento":"peso corporal","nivel":"iniciante","gif":"gifs/peito/flexao-de-braco.gif","instrucoes":"Corpo alinhado, desça até o peito quase tocar o solo e empurre de volta."},
-  {"slug":"puxada-frontal","nome":"Puxada frontal na polia","grupo":"costas","equipamento":"polia alta","nivel":"iniciante","gif":"gifs/costas/puxada-frontal.gif","instrucoes":"Puxe a barra até a parte alta do peito, levando os cotovelos para baixo."},
-  {"slug":"remada-curvada","nome":"Remada curvada com barra","grupo":"costas","equipamento":"barra","nivel":"intermediario","gif":"gifs/costas/remada-curvada.gif","instrucoes":"Tronco inclinado e coluna neutra, puxe a barra em direção ao abdômen."},
-  {"slug":"levantamento-terra","nome":"Levantamento terra","grupo":"costas","equipamento":"barra","nivel":"avancado","gif":"gifs/costas/levantamento-terra.gif","instrucoes":"Barra rente às pernas, coluna neutra, empurre o chão e estenda quadril e joelhos juntos."}
+  {
+    "slug": "supino-reto",
+    "nome": "Supino reto com barra",
+    "grupo": "peito",
+    "equipamento": "barra e banco",
+    "nivel": "intermediario",
+    "gif": "gifs/peito/supino-reto.gif",
+    "instrucoes": "Desça a barra até o peito com controle e empurre até estender os cotovelos."
+  },
+  {
+    "slug": "supino-inclinado-halteres",
+    "nome": "Supino inclinado com halteres",
+    "grupo": "peito",
+    "equipamento": "halteres e banco inclinado",
+    "nivel": "intermediario",
+    "gif": "gifs/peito/supino-inclinado-halteres.gif",
+    "instrucoes": "Empurre os halteres para cima e para dentro, descendo até a linha do peito."
+  },
+  {
+    "slug": "crucifixo-halteres",
+    "nome": "Crucifixo com halteres",
+    "grupo": "peito",
+    "equipamento": "halteres e banco",
+    "nivel": "intermediario",
+    "gif": "gifs/peito/crucifixo-halteres.gif",
+    "instrucoes": "Abra os braços com leve flexão dos cotovelos e feche abraçando o movimento."
+  },
+  {
+    "slug": "flexao-de-braco",
+    "nome": "Flexão de braço",
+    "grupo": "peito",
+    "equipamento": "peso corporal",
+    "nivel": "iniciante",
+    "gif": "gifs/peito/flexao-de-braco.gif",
+    "instrucoes": "Corpo alinhado, desça até o peito quase tocar o solo e empurre de volta."
+  },
+  {
+    "slug": "puxada-frontal",
+    "nome": "Puxada frontal na polia",
+    "grupo": "costas",
+    "equipamento": "polia alta",
+    "nivel": "iniciante",
+    "gif": "gifs/costas/puxada-frontal.gif",
+    "instrucoes": "Puxe a barra até a parte alta do peito, levando os cotovelos para baixo."
+  },
+  {
+    "slug": "remada-curvada",
+    "nome": "Remada curvada com barra",
+    "grupo": "costas",
+    "equipamento": "barra",
+    "nivel": "intermediario",
+    "gif": "gifs/costas/remada-curvada.gif",
+    "instrucoes": "Tronco inclinado e coluna neutra, puxe a barra em direção ao abdômen."
+  },
+  {
+    "slug": "levantamento-terra",
+    "nome": "Levantamento terra",
+    "grupo": "costas",
+    "equipamento": "barra",
+    "nivel": "avancado",
+    "gif": "gifs/costas/levantamento-terra.gif",
+    "instrucoes": "Barra rente às pernas, coluna neutra, empurre o chão e estenda quadril e joelhos juntos."
+  },
+  {
+    "slug": "desenvolvimento-sentado-halteres",
+    "nome": "Desenvolvimento sentado com halteres",
+    "grupo": "ombro",
+    "equipamento": "halteres e banco",
+    "nivel": "intermediario",
+    "gif": "gifs/ombro/desenvolvimento-sentado-halteres.gif",
+    "instrucoes": "Empurre os halteres acima da cabeça e desça até a altura das orelhas."
+  },
+  {
+    "slug": "agachamento-livre",
+    "nome": "Agachamento livre com barra",
+    "grupo": "perna",
+    "equipamento": "barra e suporte",
+    "nivel": "intermediario",
+    "gif": "gifs/perna/agachamento-livre.gif",
+    "instrucoes": "Desça com o quadril para trás e joelhos alinhados aos pés, suba empurrando o chão."
+  },
+  {
+    "slug": "leg-press",
+    "nome": "Leg press 45°",
+    "grupo": "perna",
+    "equipamento": "máquina leg press",
+    "nivel": "iniciante",
+    "gif": "gifs/perna/leg-press.gif",
+    "instrucoes": "Empurre a plataforma sem travar os joelhos e desça com controle."
+  },
+  {
+    "slug": "cadeira-extensora",
+    "nome": "Cadeira extensora",
+    "grupo": "perna",
+    "equipamento": "máquina extensora",
+    "nivel": "iniciante",
+    "gif": "gifs/perna/cadeira-extensora.gif",
+    "instrucoes": "Estenda os joelhos até contrair a coxa e volte devagar."
+  },
+  {
+    "slug": "mesa-flexora",
+    "nome": "Mesa flexora",
+    "grupo": "perna",
+    "equipamento": "máquina flexora",
+    "nivel": "iniciante",
+    "gif": "gifs/perna/mesa-flexora.gif",
+    "instrucoes": "Flexione os joelhos levando os calcanhares em direção aos glúteos."
+  },
+  {
+    "slug": "elevacao-lateral",
+    "nome": "Elevação lateral com halteres",
+    "grupo": "ombro",
+    "equipamento": "halteres",
+    "nivel": "iniciante",
+    "gif": "gifs/ombro/elevacao-lateral.gif",
+    "instrucoes": "Eleve os braços para os lados até a altura dos ombros, cotovelos levemente flexionados."
+  }
 ]
